@@ -1,0 +1,203 @@
+{
+  "id": "empire",
+  "slug": "empire",
+  "title": "The Empire of Mechanical Dreams",
+  "premise": "An empire learned to record dreams on copper. Then a million sleepers heard the same song.",
+  "divergence": "In 1821 a watchmaker discovered that sleeping minds could move a needle without touching it.",
+  "rules": [
+    "One turn of copper holds a minute of sleep.",
+    "Playback wears away a groove.",
+    "A recording cannot hold a waking thought."
+  ],
+  "question": "How did a song cross an empire in one night?",
+  "related": "republic",
+  "revision": 1,
+  "status": "approved",
+  "origin": "AI-assisted fiction",
+  "trail": [
+    "phones",
+    "circular",
+    "letter"
+  ],
+  "events": [
+    {
+      "year": 1821,
+      "id": "e0",
+      "sequence": 1,
+      "title": "Sleep moves a spring",
+      "description": "A watchmaker puts a coil beneath her pillow.",
+      "consequence": "She wakes to find a tiny landscape cut into the drum.",
+      "causes": []
+    },
+    {
+      "year": 1846,
+      "id": "e1",
+      "sequence": 2,
+      "title": "A market for sleep",
+      "description": "Replicas reach the industrial districts.",
+      "consequence": "Workers trade minutes of rest for recorded sea air.",
+      "causes": [
+        "e0"
+      ]
+    },
+    {
+      "year": 1872,
+      "id": "e2",
+      "sequence": 3,
+      "title": "The midnight chorus",
+      "description": "Cheap rental rolls prompt a national listening service.",
+      "consequence": "A million listeners report the same tune on the first night.",
+      "causes": [
+        "e1"
+      ]
+    },
+    {
+      "year": 1873,
+      "id": "e3",
+      "sequence": 4,
+      "title": "The factory hearing",
+      "description": "The chorus brings the makers to court.",
+      "consequence": "A service circular reveals a hidden test roll.",
+      "causes": [
+        "e2"
+      ]
+    },
+    {
+      "year": 1874,
+      "id": "e4",
+      "sequence": 5,
+      "title": "A claim for royalties",
+      "description": "News of the test reaches a former machinist.",
+      "consequence": "Her testimony ends the monopoly on recorded sleep.",
+      "causes": [
+        "e3"
+      ]
+    }
+  ],
+  "items": [
+    {
+      "id": "machine",
+      "slug": "machine",
+      "title": "The memory recorder",
+      "year": 1821,
+      "event": "e0",
+      "creator": "Eda Voss",
+      "note": "A child’s music box supplied the first spring. The glass preserves the fragile needle.",
+      "origin": "AI-assisted fiction",
+      "accession": "EMP-1821-01",
+      "related": [
+        "cylinder"
+      ],
+      "type": "Artifact",
+      "material": "Brass and glass",
+      "asset": "machine"
+    },
+    {
+      "id": "cylinder",
+      "slug": "cylinder",
+      "title": "A minute at sea",
+      "year": 1846,
+      "event": "e1",
+      "creator": "West Mill",
+      "note": "At the worn end of the roll the waves dissolve into a faint click.",
+      "origin": "AI-assisted fiction",
+      "accession": "EMP-1846-02",
+      "related": [
+        "phones"
+      ],
+      "type": "Artifact",
+      "material": "Copper",
+      "asset": "cylinder"
+    },
+    {
+      "id": "phones",
+      "slug": "phones",
+      "title": "Listening velvet",
+      "year": 1872,
+      "event": "e2",
+      "creator": "Central Exchange",
+      "note": "Two tiny dents inside the left cup match the teeth of a second spindle.",
+      "origin": "AI-assisted fiction",
+      "accession": "EMP-1872-03",
+      "related": [
+        "circular"
+      ],
+      "type": "Artifact",
+      "material": "Velvet and brass",
+      "asset": "phones",
+      "clue": "What did the second spindle carry?"
+    },
+    {
+      "id": "circular",
+      "slug": "circular",
+      "title": "Service circular 6",
+      "year": 1873,
+      "event": "e3",
+      "creator": "Central Exchange",
+      "note": "The last instruction has no inspection box.",
+      "origin": "AI-assisted fiction",
+      "accession": "EMP-1873-04",
+      "related": [
+        "letter"
+      ],
+      "type": "Document",
+      "transcript": "For fitters only\\n\\nFit the calibration roll under the left pad. Test with the governor at midnight. Before dispatch remove the roll and break the brass pin.",
+      "clue": "Whose dream became the test?"
+    },
+    {
+      "id": "letter",
+      "slug": "letter",
+      "title": "Letter to the hearing",
+      "year": 1874,
+      "event": "e4",
+      "creator": "Nell Grey",
+      "note": "The court paid Grey a penny for every pair sold.",
+      "origin": "AI-assisted fiction",
+      "accession": "EMP-1874-05",
+      "related": [
+        "machine"
+      ],
+      "type": "Document",
+      "transcript": "Dear Chair,\\n\\nI fell asleep at the bench thinking of my sister at the piano. The foreman kept the roll because the melody lasted exactly one minute.\\n\\nNell Grey",
+      "resolution": "The factory shipped the hidden calibration rolls intact. At midnight every second spindle played a copy of Nell’s dream."
+    }
+  ],
+  "assets": [
+    {
+      "id": "empire",
+      "path": "/empire.webp",
+      "alt": "Airships pass a monumental brass clock tower at sunset",
+      "width": 1920,
+      "height": 800,
+      "origin": "AI illustration",
+      "rights": "pending"
+    },
+    {
+      "id": "machine",
+      "path": "/machine.webp",
+      "alt": "An intricate clockwork instrument with a glass chamber",
+      "width": 480,
+      "height": 480,
+      "origin": "AI illustration",
+      "rights": "pending"
+    },
+    {
+      "id": "cylinder",
+      "path": "/cylinder.webp",
+      "alt": "Fine grooves circle a copper cylinder",
+      "width": 480,
+      "height": 480,
+      "origin": "AI illustration",
+      "rights": "pending"
+    },
+    {
+      "id": "phones",
+      "path": "/phones.webp",
+      "alt": "Indigo velvet listening cups with brass trim",
+      "width": 480,
+      "height": 480,
+      "origin": "AI illustration",
+      "rights": "pending"
+    }
+  ]
+}

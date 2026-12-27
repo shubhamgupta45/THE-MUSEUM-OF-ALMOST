@@ -1,0 +1,203 @@
+{
+  "id": "luna",
+  "slug": "luna",
+  "title": "The Last City on the Moon",
+  "premise": "A lunar civilization vanished overnight. One train ticket was issued after the final evacuation.",
+  "divergence": "In 1969, the first landing crew left a working oxygen plant on the Moon, turning a race into a settlement.",
+  "rules": [
+    "Every dome shares a single air main.",
+    "A sealed platform has twelve hours of reserve air.",
+    "Every printed ticket records one person still breathing inside the network."
+  ],
+  "question": "Who bought a ticket after the last train left?",
+  "related": "empire",
+  "revision": 1,
+  "status": "approved",
+  "origin": "AI-assisted fiction",
+  "trail": [
+    "ticket",
+    "order",
+    "log"
+  ],
+  "events": [
+    {
+      "year": 1969,
+      "id": "e0",
+      "sequence": 1,
+      "title": "The first breath",
+      "description": "Engineers coax oxygen from stone.",
+      "consequence": "A permanent camp grows around the plant.",
+      "causes": []
+    },
+    {
+      "year": 2028,
+      "id": "e1",
+      "sequence": 2,
+      "title": "The dome line",
+      "description": "The camp outgrows its pipes.",
+      "consequence": "Trains carry repair teams along the new air main.",
+      "causes": [
+        "e0"
+      ]
+    },
+    {
+      "year": 2147,
+      "id": "e2",
+      "sequence": 3,
+      "title": "The final departure",
+      "description": "A fracture drains the line and the last train leaves at 21:00.",
+      "consequence": "At 21:03 the ticket counter advances by one.",
+      "causes": [
+        "e1"
+      ]
+    },
+    {
+      "year": 2148,
+      "id": "e3",
+      "sequence": 4,
+      "title": "An order unsealed",
+      "description": "The discrepancy forces the Directorate to release its evacuation instructions.",
+      "consequence": "Investigators look for the keeper’s private log.",
+      "causes": [
+        "e2"
+      ]
+    },
+    {
+      "year": 2149,
+      "id": "e4",
+      "sequence": 5,
+      "title": "The keeper returns",
+      "description": "A recovered log is read at the inquiry.",
+      "consequence": "The evacuation register is amended by one name.",
+      "causes": [
+        "e3"
+      ]
+    }
+  ],
+  "items": [
+    {
+      "id": "gauge",
+      "slug": "gauge",
+      "title": "Pressure gauge",
+      "year": 1969,
+      "event": "e0",
+      "creator": "Luna Works",
+      "note": "The needle marks the minimum pressure needed for two people to work without helmets.",
+      "origin": "AI-assisted fiction",
+      "accession": "LUN-1969-01",
+      "related": [
+        "key"
+      ],
+      "type": "Artifact",
+      "material": "Enamel and steel",
+      "asset": "gauge"
+    },
+    {
+      "id": "key",
+      "slug": "key",
+      "title": "Switch key",
+      "year": 2028,
+      "event": "e1",
+      "creator": "Transit Directorate",
+      "note": "Only a station keeper could switch a passenger line to maintenance traffic.",
+      "origin": "AI-assisted fiction",
+      "accession": "LUN-2028-02",
+      "related": [
+        "ticket"
+      ],
+      "type": "Artifact",
+      "material": "Nickel silver",
+      "asset": "key"
+    },
+    {
+      "id": "ticket",
+      "slug": "ticket",
+      "title": "Return ticket № 8841",
+      "year": 2147,
+      "event": "e2",
+      "creator": "Armstrong Central",
+      "note": "The fare box was empty. A three-minute discrepancy kept this ticket out of the official count for a year.",
+      "origin": "AI-assisted fiction",
+      "accession": "LUN-2147-03",
+      "related": [
+        "order"
+      ],
+      "type": "Artifact",
+      "material": "Ceramic ink on fiber card",
+      "asset": "ticket",
+      "clue": "Why was the printer still running?"
+    },
+    {
+      "id": "order",
+      "slug": "order",
+      "title": "Emergency order 17",
+      "year": 2148,
+      "event": "e3",
+      "creator": "Transit Directorate",
+      "note": "Someone underlined the word return twice.",
+      "origin": "AI-assisted fiction",
+      "accession": "LUN-2148-04",
+      "related": [
+        "log"
+      ],
+      "type": "Document",
+      "transcript": "To all keepers, issued 2147, released 2148\\n\\nLeave the ticket printer live. If you remain to close the main, punch a return fare. Rescue reads the counter from orbit. Do not wait on the passenger platform.",
+      "clue": "Who sent the signal?"
+    },
+    {
+      "id": "log",
+      "slug": "log",
+      "title": "Station log, final entry",
+      "year": 2149,
+      "event": "e4",
+      "creator": "Ira Vale, station keeper",
+      "note": "Vale carried the original log home in a suit pocket.",
+      "origin": "AI-assisted fiction",
+      "accession": "LUN-2149-05",
+      "related": [
+        "gauge"
+      ],
+      "type": "Document",
+      "transcript": "Inquiry transcript, 2149\\n\\nAt 21:03 I punched myself through. I could hear the main closing under my feet. At dawn the rescue capsule tapped the roof twice, just as they promised.",
+      "resolution": "Nobody bought a fare. Vale stayed to seal the fracture and printed a ticket to tell the orbital crew where to find one last survivor."
+    }
+  ],
+  "assets": [
+    {
+      "id": "luna",
+      "path": "/luna.webp",
+      "alt": "Glass domes and railway tracks beneath the blue Earth",
+      "width": 1920,
+      "height": 800,
+      "origin": "AI illustration",
+      "rights": "pending"
+    },
+    {
+      "id": "gauge",
+      "path": "/gauge.webp",
+      "alt": "A worn enamel pressure dial",
+      "width": 480,
+      "height": 480,
+      "origin": "AI illustration",
+      "rights": "pending"
+    },
+    {
+      "id": "key",
+      "path": "/key.webp",
+      "alt": "A single silver railway key",
+      "width": 480,
+      "height": 480,
+      "origin": "AI illustration",
+      "rights": "pending"
+    },
+    {
+      "id": "ticket",
+      "path": "/ticket.webp",
+      "alt": "Orange and ivory railway ticket numbered 8841",
+      "width": 480,
+      "height": 480,
+      "origin": "AI illustration",
+      "rights": "pending"
+    }
+  ]
+}

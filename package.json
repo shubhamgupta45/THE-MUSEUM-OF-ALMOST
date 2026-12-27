@@ -1,0 +1,39 @@
+{
+  "name": "museum-of-almost",
+  "private": true,
+  "scripts": {
+    "dev": "next dev --webpack",
+    "build": "next build --webpack",
+    "start": "next start",
+    "lint": "eslint app lib scripts tests",
+    "check": "tsc --noEmit",
+    "test": "tsx --test tests/*.test.ts",
+    "e2e": "playwright test",
+    "draft": "tsx scripts/draft.ts",
+    "verify": "npm run lint && npm run check && npm test && npm run build",
+    "prebuild": "node --import tsx scripts/validate.ts",
+    "release": "node --import tsx scripts/validate.ts --release"
+  },
+  "dependencies": {
+    "@fontsource/dm-sans": "^6.0.0",
+    "@fontsource/instrument-serif": "^6.0.0",
+    "lucide-react": "^1.96.0",
+    "next": "^16.5.3",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.66.1",
+    "@tailwindcss/postcss": "^4.3.5",
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "eslint": "^9.39.5",
+    "eslint-config-next": "^16.5.3",
+    "prettier": "^3.10.3",
+    "tailwindcss": "^4.3.5",
+    "tsx": "^4.23.16",
+    "typescript": "^5.9.3"
+  }
+}

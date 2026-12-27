@@ -1,0 +1,203 @@
+{
+  "id": "republic",
+  "slug": "republic",
+  "title": "The Republic Without Money",
+  "premise": "An island kept its promises in clay. One unmarked token fed an entire harbor.",
+  "divergence": "In 1632, a storm carried the treasury into the sea. The islanders voted to leave it there.",
+  "rules": [
+    "A promise names one task.",
+    "Only the person who owes a task may mark its clay.",
+    "Every open promise expires at the harbor bell."
+  ],
+  "question": "Why did the bakers honor a blank token?",
+  "related": "luna",
+  "revision": 1,
+  "status": "approved",
+  "origin": "AI-assisted fiction",
+  "trail": [
+    "token",
+    "tally",
+    "clause"
+  ],
+  "events": [
+    {
+      "year": 1632,
+      "id": "e0",
+      "sequence": 1,
+      "title": "The empty vault",
+      "description": "The storm washes away the coin supply.",
+      "consequence": "The assembly rings a bell to cancel old debts.",
+      "causes": []
+    },
+    {
+      "year": 1641,
+      "id": "e1",
+      "sequence": 2,
+      "title": "The common oven",
+      "description": "The annual bell makes long contracts impractical.",
+      "consequence": "Bakers promise a loaf at a time.",
+      "causes": [
+        "e0"
+      ]
+    },
+    {
+      "year": 1670,
+      "id": "e2",
+      "sequence": 3,
+      "title": "The long rain",
+      "description": "A flood shuts the ovens on the quay.",
+      "consequence": "The hill bakery accepts a clay disc that carries no task.",
+      "causes": [
+        "e1"
+      ]
+    },
+    {
+      "year": 1671,
+      "id": "e3",
+      "sequence": 4,
+      "title": "The bread count",
+      "description": "A dispute over the disc triggers a public count.",
+      "consequence": "The tally records a loaf for every household.",
+      "causes": [
+        "e2"
+      ]
+    },
+    {
+      "year": 1672,
+      "id": "e4",
+      "sequence": 5,
+      "title": "An older agreement",
+      "description": "The tally sends clerks into the founding records.",
+      "consequence": "The assembly republishes the emergency clause.",
+      "causes": [
+        "e3"
+      ]
+    }
+  ],
+  "items": [
+    {
+      "id": "bell",
+      "slug": "bell",
+      "title": "The harbor bell",
+      "year": 1632,
+      "event": "e0",
+      "creator": "Dock guild",
+      "note": "A ship is engraved on each side to remind creditors how easily wealth can sail away.",
+      "origin": "AI-assisted fiction",
+      "accession": "REP-1632-01",
+      "related": [
+        "stamp"
+      ],
+      "type": "Artifact",
+      "material": "Cast bronze",
+      "asset": "bell"
+    },
+    {
+      "id": "stamp",
+      "slug": "stamp",
+      "title": "Bread stamp",
+      "year": 1641,
+      "event": "e1",
+      "creator": "Common Oven",
+      "note": "The sheaf leaves a mark that holds even as the crust rises.",
+      "origin": "AI-assisted fiction",
+      "accession": "REP-1641-02",
+      "related": [
+        "token"
+      ],
+      "type": "Artifact",
+      "material": "Olive wood",
+      "asset": "stamp"
+    },
+    {
+      "id": "token",
+      "slug": "token",
+      "title": "The blank obligation",
+      "year": 1670,
+      "event": "e2",
+      "creator": "Hill kiln",
+      "note": "A thumbprint fills the center. There is no sign of the usual wheat stamp.",
+      "origin": "AI-assisted fiction",
+      "accession": "REP-1670-03",
+      "related": [
+        "tally"
+      ],
+      "type": "Artifact",
+      "material": "Glazed ceramic",
+      "asset": "token",
+      "clue": "What did the bakers give in exchange?"
+    },
+    {
+      "id": "tally",
+      "slug": "tally",
+      "title": "Oven tally",
+      "year": 1671,
+      "event": "e3",
+      "creator": "Hill bakery",
+      "note": "The winter shelf was a reserve owned by all households.",
+      "origin": "AI-assisted fiction",
+      "accession": "REP-1671-04",
+      "related": [
+        "clause"
+      ],
+      "type": "Document",
+      "transcript": "Flood week\\n\\nDoors counted, 312. Loaves delivered, 312. Promises collected, none.\\n\\nCharge all flour to the winter shelf.",
+      "clue": "Who could open the reserve?"
+    },
+    {
+      "id": "clause",
+      "slug": "clause",
+      "title": "Clause on shared hunger",
+      "year": 1672,
+      "event": "e4",
+      "creator": "Island assembly",
+      "note": "A copy of this clause now hangs above each oven.",
+      "origin": "AI-assisted fiction",
+      "accession": "REP-1672-05",
+      "related": [
+        "bell"
+      ],
+      "type": "Document",
+      "transcript": "When the low ovens stand in water, any hand may press unmarked clay upon the winter shelf. The keeper shall open it for all until the tide turns.",
+      "resolution": "The blank disc invoked a common right. One resident opened the winter reserve for the entire harbor without promising repayment."
+    }
+  ],
+  "assets": [
+    {
+      "id": "republic",
+      "path": "/republic.webp",
+      "alt": "A terraced white harbor with red sails and green domes",
+      "width": 1920,
+      "height": 800,
+      "origin": "AI illustration",
+      "rights": "pending"
+    },
+    {
+      "id": "bell",
+      "path": "/bell.webp",
+      "alt": "A weathered bronze bell engraved with ships",
+      "width": 480,
+      "height": 480,
+      "origin": "AI illustration",
+      "rights": "pending"
+    },
+    {
+      "id": "stamp",
+      "path": "/stamp.webp",
+      "alt": "A sheaf carved into a wooden stamp",
+      "width": 480,
+      "height": 480,
+      "origin": "AI illustration",
+      "rights": "pending"
+    },
+    {
+      "id": "token",
+      "path": "/token.webp",
+      "alt": "Turquoise clay with a single thumbprint",
+      "width": 480,
+      "height": 480,
+      "origin": "AI illustration",
+      "rights": "pending"
+    }
+  ]
+}
